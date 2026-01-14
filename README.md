@@ -21,12 +21,14 @@ Welcome to my GitHub profile! I am a student at **Independent University, Bangla
 ### Computer Science Fundamentals
 - Algorithms  
 - Data Structures  
-- Database Management Systems  
+- Database Management Systems
+- Object Oriented Programming 
 
 ### Tools & Technologies
 - Git & GitHub  
 - Linux  
-- VS Code  
+- VS Code
+- IntelliJ 
 
 ### Soft Skills
 - Teamwork & Collaboration  
@@ -59,6 +61,6 @@ Welcome to my GitHub profile! I am a student at **Independent University, Bangla
 ---
 
 ## 📫 Contact Me
-📧 Email: your_email@example.com  
+📧 Email: madhumohona247@gmail.com  
 💼 LinkedIn: https://www.linkedin.com/in/yourusername/  
 
