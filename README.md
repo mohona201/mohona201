@@ -1,30 +1,64 @@
-# Profile
+# 👋 Hi, I'm Mohona!
 
-## Name
-Your Name Here
+Welcome to my GitHub profile! I am a student at **Independent University, Bangladesh (IUB)**, pursuing a degree in **Computer Science and Engineering (CSE)**. I am passionate about technology, problem-solving, and continuous learning. Alongside my academic journey, I actively participate in volunteering and campus activities that promote science, creativity, and collaboration.
 
-## About Me
-Add a brief description about yourself. For example:
-> I am a passionate developer interested in open source, web development, and learning new technologies. I enjoy working on collaborative projects and always strive to write clean and efficient code.
+---
 
-## Skills
-- Programming Language 1 (e.g., Python)
-- Programming Language 2 (e.g., JavaScript)
-- Framework/Tool 1 (e.g., React)
-- Framework/Tool 2 (e.g., Docker)
-- Other skills...
+## 📚 Education
+🎓 **BSc in Computer Science and Engineering (ongoing)**  
+🏫 Independent University, Bangladesh (IUB)
 
-## Contact
-- **GitHub:** [github.com/yourusername](https://github.com/yourusername)
-- **Email:** your.email@example.com
-- **LinkedIn:** [linkedin.com/in/yourprofile](https://linkedin.com/in/yourprofile)
+---
 
-## Fun Facts
-- 🛠️ Always experimenting with new tools and frameworks
-- 🌍 Love to contribute to meaningful open source projects
-- 🎸 Enjoy playing music and outdoor activities
+## 🖥️ Skills
 
-## Projects
-A sample of your notable projects:
-- **Project One:** Short project description or [repo link](#)
-- **Project Two:** Short project description or [repo link](#)
+### Programming Languages
+- Python  
+- Java  
+- JavaScript  
+- SQL  
+
+### Computer Science Fundamentals
+- Algorithms  
+- Data Structures  
+- Database Management Systems  
+
+### Tools & Technologies
+- Git & GitHub  
+- Linux  
+- VS Code  
+
+### Soft Skills
+- Teamwork & Collaboration  
+- Communication  
+- Problem Solving  
+- Event Coordination  
+
+---
+
+## 🌌 Volunteering Experience
+**Volunteer – Durbin Astronomy Night, IUB**  
+- Assisted in organizing astronomy outreach events  
+- Supported event logistics and participant engagement  
+- Helped create an interactive learning environment to promote interest in science and astronomy  
+
+---
+
+## 🔭 Current Focus
+- Enhancing programming and algorithmic skills  
+- Working on academic and personal software projects  
+- Exploring data-driven and problem-solving approaches  
+- Collaborating with peers on technical and volunteer-based initiatives  
+
+---
+
+## 📊 GitHub Activity
+- Actively working on coursework and personal projects  
+- Practicing clean code, version control, and documentation  
+
+---
+
+## 📫 Contact Me
+📧 Email: your_email@example.com  
+💼 LinkedIn: https://www.linkedin.com/in/yourusername/  
+
